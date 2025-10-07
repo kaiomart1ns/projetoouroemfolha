@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="40" viewBox="0 0 160 40">
+  <rect rx="6" ry="6" width="160" height="40" fill="#ffffff"/>
+  <g transform="translate(6,6)">
+    <path d="M6 2 L14 2 L18 6 L18 24 L6 24 Z" fill="#D4AF37" stroke="#b58f2a"/>
+    <path d="M20 0 L36 0 L36 28 L20 28 Z" fill="#f6e9c4" stroke="#d4c08a"/>
+    <text x="46" y="20" font-family="Segoe UI, Arial" font-size="12" fill="#2c3e50">Ouro em Folha</text>
+  </g>
+</svg>

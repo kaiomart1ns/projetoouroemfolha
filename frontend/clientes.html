@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Ouro em Folha — Clientes</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+<nav class="navbar navbar-expand-lg navbar-white bg-white shadow-sm">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <img src="assets/logo.svg" alt="Ouro em Folha" height="36" class="me-2"/>
+    </a>
+    <div class="ms-auto">
+      <a class="btn btn-outline-primary me-2" href="index.html">Dashboard</a>
+      <a class="btn btn-outline-primary" href="livros.html">Livros</a>
+    </div>
+  </div>
+</nav>
+
+<main class="container py-5">
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <div>
+      <h2 class="h4">Clientes</h2>
+      <p class="text-muted small">Gerencie os clientes na lista de espera</p>
+    </div>
+    <div>
+      <button class="btn btn-success" id="btnNovoCliente" data-bs-toggle="modal" data-bs-target="#clienteModal">+ Novo Cliente</button>
+    </div>
+  </div>
+
+  <div id="alerts"></div>
+
+  <div class="card shadow-sm">
+    <div class="card-body p-0">
+      <div class="table-responsive">
+        <table class="table table-hover mb-0" id="clientesTable">
+          <thead class="table-light">
+            <tr><th>ID</th><th>CPF</th><th>Nome</th><th>Telefone</th><th>Email</th><th>Livros</th><th>Ações</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</main>
+
+<div class="modal fade" id="clienteModal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <form id="clienteForm">
+        <div class="modal-header">
+          <h5 class="modal-title" id="clienteModalTitle">Novo Cliente</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <input type="hidden" id="cliente_original_id" />
+          <div class="mb-3">
+            <label for="cli_cpf" class="form-label">CPF</label>
+            <input type="text" class="form-control" id="cli_cpf" placeholder="00000000000" />
+            <div class="form-text">CPF é informativo; o relacionamento usa o ID do cliente.</div>
+          </div>
+          <div class="mb-3">
+            <label for="cli_nome" class="form-label">Nome *</label>
+            <input type="text" class="form-control" id="cli_nome" required />
+          </div>
+          <div class="mb-3">
+            <label for="cli_telefone" class="form-label">Telefone</label>
+            <input type="text" class="form-control" id="cli_telefone" />
+          </div>
+          <div class="mb-3">
+            <label for="cli_email" class="form-label">Email *</label>
+            <input type="email" class="form-control" id="cli_email" required />
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+          <button type="submit" class="btn btn-primary">Salvar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<footer class="footer mt-auto py-3 bg-white border-top">
+  <div class="container text-center text-muted small">
+    ADS - PROGRAMAÇÃO PRA INTERNET - KAIO MARTINS PEREIRA ®
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/api.js"></script>
+<script src="js/main.js"></script>
+<script src="js/clientes.js"></script>
+</body>
+</html>

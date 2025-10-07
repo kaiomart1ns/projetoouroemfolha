@@ -1,0 +1,21 @@
+-- criar banco de dados
+CREATE DATABASE IF NOT EXISTS ouro_em_folha CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE ouro_em_folha;
+
+CREATE TABLE IF NOT EXISTS CLIENTES (
+  cliente_id INT NOT NULL AUTO_INCREMENT,
+  cli_cpf VARCHAR(20),
+  cli_nome VARCHAR(200) NOT NULL,
+  cli_telefone VARCHAR(50),
+  cli_email VARCHAR(200) NOT NULL,
+  PRIMARY KEY (cliente_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE IF NOT EXISTS LIVROS (
+  liv_id INT NOT NULL AUTO_INCREMENT,
+  liv_titulo VARCHAR(300) NOT NULL,
+  liv_autor VARCHAR(200) NOT NULL,
+  cliente_id INT,
+  PRIMARY KEY (liv_id),
+  CONSTRAINT fk_livro_cliente FOREIGN KEY (cliente_id) REFERENCES CLIENTES(cliente_id) ON DELETE CASCADE ON UPDATE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;

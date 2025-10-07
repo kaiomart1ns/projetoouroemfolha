@@ -1,0 +1,15 @@
+
+:root{
+  --primary:#4c7bd9;
+  --muted:#6c7a89;
+  --card:#ffffff;
+  --bg:#f7f9fc;
+}
+body{ background:var(--bg); color:#24323a; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
+.navbar-white{ background: var(--card); }
+.card{ border-radius:12px; }
+.table-hover tbody tr:hover{ background:#f1f5ff; }
+.btn-primary{ background:var(--primary); border-color:var(--primary); }
+.btn-outline-primary{ color:var(--primary); border-color:rgba(76,123,217,0.18); }
+.footer{ background:transparent; }
+small.text-muted{ color:var(--muted) !important; }
